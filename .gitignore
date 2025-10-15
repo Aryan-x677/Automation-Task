@@ -1,0 +1,27 @@
+# === Python Cache ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Virtual Environment ===
+venv/
+.env/
+.envrc
+*.env
+
+# === Credentials ===
+credentials/
+*.json
+
+# === IDE / Editor Files ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === Logs & Temp Files ===
+*.log
+*.tmp
+*.bak
